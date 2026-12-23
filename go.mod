@@ -12,18 +12,18 @@ require (
 )
 
 require (
-	github.com/aws/aws-sdk-go-v2/credentials v1.22.0 // indirect
-	github.com/aws/aws-sdk-go-v2/feature/ec2/imds v1.20.14 // indirect
-	github.com/aws/aws-sdk-go-v2/internal/configsources v1.5.17 // indirect
-	github.com/aws/aws-sdk-go-v2/internal/endpoints/v2 v2.8.17 // indirect
-	github.com/aws/aws-sdk-go-v2/internal/v4a v1.5.17 // indirect
-	github.com/aws/aws-sdk-go-v2/service/internal/accept-encoding v1.13.29 // indirect
-	github.com/aws/aws-sdk-go-v2/service/internal/presigned-url v1.14.17 // indirect
-	github.com/aws/aws-sdk-go-v2/service/signin v1.16.0 // indirect
-	github.com/aws/aws-sdk-go-v2/service/sso v1.41.0 // indirect
-	github.com/aws/aws-sdk-go-v2/service/ssooidc v1.46.0 // indirect
-	github.com/aws/aws-sdk-go-v2/service/sts v1.57.0 // indirect
-	github.com/aws/smithy-go v1.30.1 // indirect
+	github.com/aws/aws-sdk-go-v2/credentials v1.22.1 // indirect
+	github.com/aws/aws-sdk-go-v2/feature/ec2/imds v1.20.15 // indirect
+	github.com/aws/aws-sdk-go-v2/internal/configsources v1.5.18 // indirect
+	github.com/aws/aws-sdk-go-v2/internal/endpoints/v2 v2.8.18 // indirect
+	github.com/aws/aws-sdk-go-v2/internal/v4a v1.5.18 // indirect
+	github.com/aws/aws-sdk-go-v2/service/internal/accept-encoding v1.13.30 // indirect
+	github.com/aws/aws-sdk-go-v2/service/internal/presigned-url v1.14.18 // indirect
+	github.com/aws/aws-sdk-go-v2/service/signin v1.16.1 // indirect
+	github.com/aws/aws-sdk-go-v2/service/sso v1.41.1 // indirect
+	github.com/aws/aws-sdk-go-v2/service/ssooidc v1.46.1 // indirect
+	github.com/aws/aws-sdk-go-v2/service/sts v1.57.1 // indirect
+	github.com/aws/smithy-go v1.31.0 // indirect
 	github.com/go-openapi/swag/cmdutils v0.27.1 // indirect
 	github.com/go-openapi/swag/conv v0.27.1 // indirect
 	github.com/go-openapi/swag/fileutils v0.27.1 // indirect
@@ -44,9 +44,9 @@ require (
 
 require (
 	github.com/Azure/go-ansiterm v0.0.0-20250102033503-faa5f7b0171c // indirect
-	github.com/aws/aws-sdk-go-v2 v1.50.0
-	github.com/aws/aws-sdk-go-v2/config v1.34.0
-	github.com/aws/aws-sdk-go-v2/service/ec2 v1.355.0
+	github.com/aws/aws-sdk-go-v2 v1.51.0
+	github.com/aws/aws-sdk-go-v2/config v1.34.1
+	github.com/aws/aws-sdk-go-v2/service/ec2 v1.355.1
 	github.com/blang/semver/v4 v4.0.0 // indirect
 	github.com/davecgh/go-spew v1.1.2-0.20180830191138-d8f796af33cc // indirect
 	github.com/emicklei/go-restful/v3 v3.13.0 // indirect
